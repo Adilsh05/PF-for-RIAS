@@ -1,0 +1,24 @@
+// android/settings.gradle
+pluginManagement {
+    includeBuild('../node_modules/@react-native/gradle-plugin')
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+        // локальный maven на случай, если react-native-gradle-plugin локален
+        maven { url = uri("$rootDir/../node_modules/react-native/android") }
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()
+        mavenCentral()
+        mavenLocal()
+        maven { url = uri("$rootDir/../node_modules/react-native/android") }
+    }
+}
+
+rootProject.name = "ParkingFinderApp"
+include ':app'

@@ -8,3 +8,6 @@
 #   http://developer.android.com/guide/developing/tools/proguard.html
 
 # Add any project specific keep options here:
+# Yandex Maps SDK
+-keep class com.yandex.mapkit.** { *; }
+-dontwarn com.yandex.mapkit.**
